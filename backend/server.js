@@ -7,7 +7,7 @@ dotenv.config({})
 const app = express();
 connectDB();
 
-const PORT = process.env.PORT
+const PORT = process.env.PORT || 8000
 
 
 app.use(express.json());
